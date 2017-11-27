@@ -8,8 +8,6 @@ The potential speedup of an algorithm on a parallel computing platform is given 
 
 ![f1]
 
-$S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}$
-
 In which: 
 * ![f2] is the speed up obtained in the parallel program execution.
 * ![f3] is the part of the code that will be executed in a secuencial way.
@@ -17,5 +15,5 @@ In which:
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=p
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl={f}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl={p}
