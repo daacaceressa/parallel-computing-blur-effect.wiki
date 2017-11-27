@@ -1,2 +1,0 @@
-El algoritmo de box blur (también conocido como filtro lineal de cuadro) es un filtro lineal de dominio espacial en el que cada píxel de la imagen resultante tiene un valor igual al promedio de los valores de sus píxeles vecinos en la imagen original. Los píxeles vecinos son aquellos que hacen parte de una matriz cuadrada en cuyo centro está el píxel que se va a
-calcular, el tamaño de esta matriz es llamado kernel y debe ser definido y fijado antes de la ejecución del algoritmo.
