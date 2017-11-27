@@ -2,7 +2,7 @@ The Portable Operating System Interface (POSIX) is a family of standards specifi
 
 The POSIX part of this project is the most low level form of parallelism we can achieve. By using the pthread library we are able to use different functions for creating and managing threads.
 
-The funcitons used in this project are:
+The functions used in this project are:
 
 * `pthread_create`: This function is used to create a new thread
 * `pthread_join`: This function suspends execution of the calling thread until the target thread terminates, unless the target thread has already terminated.
