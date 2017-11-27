@@ -10,7 +10,7 @@ The potential speedup of an algorithm on a parallel computing platform is given 
 
 In which: 
 * ![f2] is the speed up obtained in the parallel program execution.
-* ![f3] is the part of the code that will be executed in a secuencial way.
+* ![f3] is the percentage of the code that will be executed in a secuencial way.
 * ![f4] is the number of processors.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}
