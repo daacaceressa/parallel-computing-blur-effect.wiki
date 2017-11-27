@@ -1,3 +1,7 @@
 Box blur algorithm (also known as linear filter box) is a spatial domain linear filter in which each pixel in the resulting image has a value equal to the average value of its neighboring pixels in the input image. The neighboring pixels are those that are part of a square matrix in which the center is the pixel to be calculated, the size of this matrix is ​​called kernel and must be defined and set before the execution of the algorithm. It is also important to know that this kernel must be an odd number.
 
 Because all the neighboring pixels have the same weight on the pixel to be calculated, this algorithm can be optimized by using an accumulated one, which is much simpler than using other techniques such as sliding window. However, in order to better appreciate the parallelization of the algorithm, the implementation used in this practice has no optimization.
+
+The algorithm divides the total number of rows in the image among the number of threads used, so that all process have the same number of rows. To achieve this, we use the function blurRows, which receives as a parameter the id of the thread that executes this function, and with this same calculates which rows correspond to it. Below is an example of the work distribution using 4 threads:
+
+![](https://drive.google.com/file/d/1ib7x4iXyRAL2N5k_ejzAsVXDqa5cnqFq/view)
