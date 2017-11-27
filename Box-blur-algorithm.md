@@ -4,4 +4,4 @@ Because all the neighboring pixels have the same weight on the pixel to be calcu
 
 The algorithm divides the total number of rows in the image among the number of threads used, so that all process have the same number of rows. To achieve this, we use the function blurRows, which receives as a parameter the id of the thread that executes this function, and with this same calculates which rows correspond to it. Below is an example of the work distribution using 4 threads:
 
-![](https://drive.google.com/file/d/1ib7x4iXyRAL2N5k_ejzAsVXDqa5cnqFq/view)
+![](https://lh6.googleusercontent.com/tmnUF24lUJWwBCiL1yT1uqyTqIZqdtiw1c-1AMWm0zqRXV5awpiZ-2rh_V7dkPlCF5OdsLPyHY5UrA=w1600-h769-rw)
