@@ -8,6 +8,9 @@ The potential speedup of an algorithm on a parallel computing platform is given 
 
 $S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}$
 
+ $\Gamma(n) = (n-1)!\quad\forall n\in\mathbb N$
+
+
 In which: 
 > - $S_p$ is the speed up obtained in the parallel program execution.
 > - $f$ is the part of the code that will be executed in a secuencial way.
