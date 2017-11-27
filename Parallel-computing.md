@@ -17,3 +17,4 @@ In which:
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=f
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=p
+
