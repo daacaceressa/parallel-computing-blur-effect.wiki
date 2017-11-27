@@ -15,5 +15,5 @@ In which:
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl={f}
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl={p}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=p
