@@ -4,5 +4,5 @@ The POSIX part of this project is the most low level form of parallelism we can 
 
 The funcitons used in this project are:
 
-* pthread_create: This function is used to create a new thread
-* pthread_join: This function suspends execution of the calling thread until the target thread terminates, unless the target thread has already terminated.
+* `pthread_create`: This function is used to create a new thread
+* `pthread_join`: This function suspends execution of the calling thread until the target thread terminates, unless the target thread has already terminated.
