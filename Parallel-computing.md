@@ -6,9 +6,13 @@ Optimally, the speedup from parallelization would be linear—doubling the numbe
 
 The potential speedup of an algorithm on a parallel computing platform is given by Amdahl's law
 
+![f1]
+
 $S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}$
 
 In which: 
 * $S_p$ is the speed up obtained in the parallel program execution.
 * $f$ is the part of the code that will be executed in a secuencial way.
 * $p$ is the number of processors.
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=S_{p}(n)=\frac{1}{f-\frac{1-f}{p}}
