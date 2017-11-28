@@ -3,3 +3,5 @@ This project is intented to show how the box blur algorithm works, how the paral
 The following gif is an example of the different levels of blurring we can obtain with this implementation.
 
 ![](https://lh4.googleusercontent.com/RG5JDxzw7P7o0etIH9--Z9K34RN9LIZnehh8soKeqgp_ZBSuLMzz-_IzYhjiR7jyALn4DbiF2xqqgfYkAnelt5hJeZLtSjN81ZnC=w1600-h769)
+
+[StackEdit](https://stackedit.io/) 
