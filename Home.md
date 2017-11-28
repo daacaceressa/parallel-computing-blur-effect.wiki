@@ -1,4 +1,4 @@
-This project is intented to show how the [box blur](https://github.com/daacaceressa/parallel-computing-blur-effect/wiki/Box-blur-algorithm) algorithm works, how the parallel paradigm can be applied to it and the different tools that we can use to apply it.
+This project is intented to show how the [box blur](https://github.com/daacaceressa/parallel-computing-blur-effect/wiki/Box-blur-algorithm) algorithm works, how the [parallel](https://github.com/daacaceressa/parallel-computing-blur-effect/wiki/Parallel-computing) paradigm can be applied to it and the different tools that we can use to apply it.
 
 The following gif is an example of the different levels of blurring we can obtain with this implementation.
 
