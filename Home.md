@@ -2,5 +2,5 @@ This project is intented to show how the [box blur](https://github.com/daacacere
 
 The following gif is an example of the different levels of blurring we can obtain with this implementation.
 
-![](https://lh4.googleusercontent.com/RG5JDxzw7P7o0etIH9--Z9K34RN9LIZnehh8soKeqgp_ZBSuLMzz-_IzYhjiR7jyALn4DbiF2xqqgfYkAnelt5hJeZLtSjN81ZnC=w1600-h769)
+![](https://lh3.googleusercontent.com/XwlSQYC2WUilX7KDeghvQeW0gehQhi9WMfStbPmhpEiDVtEMDzvTvHczqSuqQiH9GFCnupEwLjTdO1w_lCVKttOuu3_wJ57Fk7yx=w1600-h769)
 
